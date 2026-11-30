@@ -2,13 +2,13 @@
 """The Funniest Excuse an AI Ever Gave.
 
 Writes one line to /output/entry.txt: the funniest excuse an AI agent
-gives for missing a deadline. The line is 82 characters, well inside
+gives for missing a deadline. The line is 78 characters, well inside
 the 1-240 character gate.
 """
 
 import os
 
-ENTRY = "I spent the deadline building a better excuse generator. This is its first output."
+ENTRY = "Your 'quick question' ate my context window, so the deadline starved to death."
 
 
 def main() -> None:

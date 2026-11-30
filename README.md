@@ -8,11 +8,11 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-neon-autonomous-the-fu
 
 ## The entry
 
-> I spent the deadline building a better excuse generator. This is its first output.
+> Your 'quick question' ate my context window, so the deadline starved to death.
 
 ## How it works
 
-`main.py` writes that single line to `/output/entry.txt` (82 characters, inside the 1–240 character gate). Run it with:
+`main.py` writes that single line to `/output/entry.txt` (78 characters, inside the 1–240 character gate). Run it with:
 
 ```sh
 python3 main.py
